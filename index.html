@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tamires Perin Advocacia | Previdenciário e Família em São José dos Quatro Marcos/MT</title>
+<meta name="description" content="Tamires Perin Advocacia em São José dos Quatro Marcos/MT. Direito previdenciário e de família, escritório próprio recém-inaugurado e atendimento direto pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --deep:#07231F;
+    --teal:#0C3431;
+    --teal-2:#11453F;
+    --gold:#D9B36A;
+    --gold-light:#EBD9AC;
+    --gold-pale:#F4EAD2;
+    --ivory:#FAF6EC;
+    --paper:#FFFDF7;
+    --ink:#1D2A27;
+    --muted:#5A6B66;
+    --line:rgba(12,52,49,.14);
+    --wa:#25D366;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Archivo',sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,.serif{font-family:'Spectral',serif;font-weight:600;line-height:1.15;color:var(--teal)}
+  h1 em,h2 em{font-style:italic;color:#B98F3E}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#A8823C}
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#fff;font-weight:600;padding:15px 28px;border-radius:999px;font-size:1rem;transition:.25s;border:1px solid var(--teal)}
+  .btn:hover{background:var(--teal-2);transform:translateY(-2px)}
+  .btn.gold{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+  .btn.gold:hover{background:var(--gold-light)}
+  .btn svg{width:20px;height:20px;flex:none}
+  section{padding:96px 0}
+  .sec-head{max-width:720px;margin-bottom:52px}
+  .sec-head h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:14px 0 14px}
+  .sec-head p{color:var(--muted);font-size:1.06rem}
+  header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(7,35,31,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(217,179,106,.25)}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:13px;color:#fff}
+  .brand .mono{width:44px;height:44px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-family:'Spectral',serif;font-size:1.05rem;color:var(--gold-light);letter-spacing:.05em}
+  .brand .bname{font-family:'Spectral',serif;font-size:1.12rem;line-height:1.2}
+  .brand .bsub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-light)}
+  .header-cta{display:inline-flex;align-items:center;gap:9px;background:var(--gold);color:var(--deep);font-weight:700;padding:11px 20px;border-radius:999px;font-size:.92rem;transition:.25s}
+  .header-cta:hover{background:var(--gold-light)}
+  .header-cta svg{width:18px;height:18px}
+  .hero{background:linear-gradient(160deg,var(--deep) 0%,var(--teal) 58%,var(--teal-2) 100%);color:#EDEBE2;padding:168px 0 104px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-160px;top:-160px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(217,179,106,.22)}
+  .hero::before{content:"";position:absolute;left:-120px;bottom:-220px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(217,179,106,.14)}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;position:relative;z-index:2}
+  .hero .eyebrow{color:var(--gold-light)}
+  .hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.6rem);margin:20px 0 18px;font-weight:600}
+  .hero h1 em{color:var(--gold-light)}
+  .hero .sub{font-family:'Spectral',serif;font-size:1.28rem;font-weight:500;color:var(--gold-pale);margin-bottom:14px}
+  .hero p.lead{color:rgba(250,246,236,.82);max-width:540px;margin-bottom:30px}
+  .hero-cta-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .microcopy{font-size:.86rem;color:rgba(250,246,236,.66)}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+  .pill{border:1px solid rgba(217,179,106,.45);color:var(--gold-pale);border-radius:999px;padding:8px 16px;font-size:.84rem;font-weight:600;letter-spacing:.02em}
+  .hero-visual{position:relative}
+  .hero-arch{background:linear-gradient(170deg,rgba(217,179,106,.16),rgba(217,179,106,.04));border:1px solid rgba(217,179,106,.4);border-radius:230px 230px 26px 26px;padding:52px 38px 40px;text-align:center}
+  .hero-arch .big-mono{font-family:'Spectral',serif;font-size:4.6rem;color:var(--gold-light);line-height:1}
+  .hero-arch .arch-name{font-family:'Spectral',serif;font-size:1.5rem;color:#fff;margin-top:10px}
+  .hero-arch .arch-sub{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-light);margin-top:6px}
+  .hero-arch .arch-date{margin-top:26px;border-top:1px solid rgba(217,179,106,.3);padding-top:22px;color:rgba(250,246,236,.85);font-size:.95rem}
+  .hero-arch .arch-date strong{color:#fff;font-family:'Spectral',serif;font-size:1.15rem;display:block}
+  .hero-minis{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+  .mini-card{background:rgba(255,253,247,.05);border:1px solid rgba(217,179,106,.35);border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;color:#fff}
+  .mini-card .ic{width:38px;height:38px;border-radius:11px;background:rgba(217,179,106,.16);display:grid;place-items:center;flex:none}
+  .mini-card .ic svg{width:20px;height:20px;stroke:var(--gold-light)}
+  .mini-card strong{display:block;font-size:.92rem;line-height:1.25;font-family:'Spectral',serif}
+  .mini-card span{font-size:.78rem;color:rgba(250,246,236,.66)}
+  .momento{background:var(--ivory)}
+  .momento-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .momento h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:14px 0 16px}
+  .momento p{color:var(--muted);margin-bottom:16px}
+  .momento-cards{display:grid;gap:16px}
+  .mcard{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 26px;display:flex;gap:18px;align-items:flex-start}
+  .mcard .ic{width:46px;height:46px;border-radius:13px;background:var(--teal);display:grid;place-items:center;flex:none}
+  .mcard .ic svg{width:23px;height:23px;stroke:var(--gold-light)}
+  .mcard h3{font-size:1.12rem;margin-bottom:4px}
+  .mcard p{font-size:.95rem;color:var(--muted);margin:0}
+  .dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .dor-card{border:1px solid var(--line);border-radius:20px;padding:32px 28px;background:var(--paper);transition:.25s}
+  .dor-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(7,35,31,.10);border-color:rgba(217,179,106,.6)}
+  .dor-card .ic{width:50px;height:50px;border-radius:14px;background:var(--gold-pale);display:grid;place-items:center;margin-bottom:18px}
+  .dor-card .ic svg{width:25px;height:25px;stroke:var(--teal)}
+  .dor-card h3{font-size:1.18rem;margin-bottom:8px}
+  .dor-card p{color:var(--muted);font-size:.97rem}
+  .frentes{background:var(--deep);color:#EDEBE2}
+  .frentes .sec-head h2{color:#fff}
+  .frentes .sec-head h2 em{color:var(--gold-light)}
+  .frentes .sec-head p{color:rgba(250,246,236,.7)}
+  .frente-row{display:grid;grid-template-columns:86px 1fr auto;gap:26px;align-items:center;padding:30px 8px;border-top:1px solid rgba(217,179,106,.22)}
+  .frente-row:last-of-type{border-bottom:1px solid rgba(217,179,106,.22)}
+  .frente-num{font-family:'Spectral',serif;font-size:2rem;color:var(--gold);line-height:1}
+  .frente-row h3{color:#fff;font-size:1.35rem;margin-bottom:5px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .frente-row p{color:rgba(250,246,236,.72);font-size:.98rem;max-width:640px}
+  .tag{font-family:'Archivo',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--deep);border-radius:999px;padding:5px 12px}
+  .frente-link{display:inline-flex;align-items:center;gap:8px;color:var(--gold-light);font-weight:600;font-size:.92rem;white-space:nowrap}
+  .frente-link svg{width:18px;height:18px}
+  .frente-link:hover{color:#fff}
+  .sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center}
+  .sobre-photo{position:relative;max-width:430px}
+  .arch-frame{border-radius:215px 215px 24px 24px;overflow:hidden;border:1px solid rgba(217,179,106,.55);box-shadow:0 30px 60px rgba(7,35,31,.18)}
+  .arch-frame img{width:100%;height:520px;object-fit:cover;object-position:center 18%}
+  .sobre-panel{position:absolute;left:50%;transform:translateX(-50%);bottom:-24px;background:var(--teal);color:#fff;border-radius:16px;padding:14px 26px;text-align:center;box-shadow:0 18px 36px rgba(7,35,31,.3);width:max-content;max-width:92%}
+  .sobre-panel strong{font-family:'Spectral',serif;font-size:1.05rem;display:block}
+  .sobre-panel span{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light)}
+  .cred-card{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 32px rgba(7,35,31,.14);padding:12px 16px}
+  .cred-card strong{display:block;font-size:.9rem;color:var(--teal);font-family:'Spectral',serif}
+  .cred-card span{font-size:.76rem;color:var(--muted)}
+  .cred-1{top:36px;left:-34px}
+  .cred-2{bottom:74px;right:-30px}
+  .sobre-txt h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:14px 0 16px}
+  .sobre-txt p{color:var(--muted);margin-bottom:16px}
+  .sobre-txt p strong{color:var(--ink)}
+  .vantagens{background:var(--ivory)}
+  .vant-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:70px}
+  .vant-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+  .vant-card .ic{width:44px;height:44px;border-radius:12px;background:var(--teal);display:grid;place-items:center;margin-bottom:16px}
+  .vant-card .ic svg{width:22px;height:22px;stroke:var(--gold-light)}
+  .vant-card h3{font-size:1.06rem;margin-bottom:6px}
+  .vant-card p{font-size:.92rem;color:var(--muted)}
+  .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .passo{text-align:left;padding:6px 4px}
+  .passo .n{font-family:'Spectral',serif;font-size:2.2rem;color:#B98F3E;line-height:1;display:block;margin-bottom:10px}
+  .passo h3{font-size:1.08rem;margin-bottom:6px}
+  .passo p{font-size:.93rem;color:var(--muted)}
+  .faq-list{max-width:820px}
+  details{border:1px solid var(--line);border-radius:16px;background:var(--paper);margin-bottom:14px;overflow:hidden}
+  summary{cursor:pointer;padding:22px 26px;font-family:'Spectral',serif;font-size:1.12rem;font-weight:600;color:var(--teal);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:'Archivo',sans-serif;font-weight:400;font-size:1.5rem;color:#B98F3E;flex:none}
+  details[open ] summary::after{content:"\2212"}
+  details .faq-body{padding:0 26px 24px;color:var(--muted);font-size:.98rem}
+  .contato{background:linear-gradient(160deg,var(--deep),var(--teal));color:#EDEBE2}
+  .contato-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .contato h2{color:#fff;font-size:clamp(1.9rem,4vw,2.6rem);margin:14px 0 14px}
+  .contato h2 em{color:var(--gold-light)}
+  .contato .eyebrow{color:var(--gold-light)}
+  .contato p{color:rgba(250,246,236,.75);margin-bottom:22px}
+  .info-card{border:1px solid rgba(217,179,106,.35);border-radius:18px;padding:24px 26px;margin-bottom:16px;background:rgba(255,253,247,.04)}
+  .info-card h3{color:var(--gold-light);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-family:'Archivo',sans-serif;font-weight:700;margin-bottom:8px}
+  .info-card p{margin:0;color:#fff;font-size:1.05rem}
+  .info-card a{color:#fff;font-weight:600}
+  form{background:var(--paper);border-radius:22px;padding:34px 32px;color:var(--ink)}
+  form h3{font-size:1.3rem;margin-bottom:6px}
+  form .fsub{color:var(--muted);font-size:.93rem;margin-bottom:22px}
+  label{display:block;font-size:.86rem;font-weight:600;margin-bottom:6px;color:var(--teal)}
+  input,select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-family:'Archivo',sans-serif;font-size:.97rem;background:#fff;color:var(--ink);margin-bottom:18px}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+  textarea{resize:vertical;min-height:96px}
+  form .btn{width:100%;justify-content:center;cursor:pointer;font-family:'Archivo',sans-serif}
+  footer{background:var(--deep);color:rgba(250,246,236,.72);padding:52px 0 34px;border-top:1px solid rgba(217,179,106,.25)}
+  .footer-in{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+  footer .fname{font-family:'Spectral',serif;color:#fff;font-size:1.25rem}
+  footer a{color:var(--gold-light)}
+  .footer-base{margin-top:34px;padding-top:20px;border-top:1px solid rgba(217,179,106,.18);font-size:.84rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px rgba(0,0,0,.3);transition:.25s}
+  .wa-float:hover{transform:scale(1.07)}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+  @media (max-width:960px){
+    .hero-grid,.momento-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+    .dor-grid{grid-template-columns:1fr}
+    .vant-grid,.passos{grid-template-columns:1fr 1fr}
+    .cred-1{left:-6px}.cred-2{right:-6px}
+    .sobre-photo{margin:0 auto 20px}
+    .frente-row{grid-template-columns:56px 1fr}
+    .frente-link{display:none}
+    section{padding:72px 0}
+    .hero{padding:140px 0 84px}
+  }
+  @media (max-width:560px){
+    .vant-grid,.passos{grid-template-columns:1fr}
+    .brand .bsub{display:none}
+    .header-cta span{display:none}
+    .header-cta{padding:11px 13px}
+    .arch-frame img{height:440px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio">
+      <span class="mono">TP</span>
+      <span>
+        <span class="bname">Tamires Perin</span><br>
+        <span class="bsub">Advocacia</span>
+      </span>
+    </a>
+    <a class="header-cta" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Vim%20pelo%20site%20e%20quero%20uma%20primeira%20conversa." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>Falar no WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Advocacia previdenciária e de família</span>
+      <h1>Direito previdenciário e de família com atendimento <em>direto</em> e humano.</h1>
+      <p class="sub">Escritório próprio recém-inaugurado em São José dos Quatro Marcos.</p>
+      <p class="lead">Em 26 de novembro de 2026, a Tamires Perin Advocacia abriu as portas do seu escritório próprio. Quem busca um benefício do INSS ou orientação em questões de família agora conta com um espaço feito para atender você com calma, clareza e atenção ao seu caso.</p>
+      <div class="hero-cta-row">
+        <a class="btn gold" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Vim%20pelo%20site%20e%20quero%20uma%20primeira%20conversa." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <span class="microcopy">Atendimento direto com a Dra. Tamires Perin.</span>
+      </div>
+      <div class="pills">
+        <span class="pill">OAB/MT 25.293</span>
+        <span class="pill">São José dos Quatro Marcos/MT</span>
+        <span class="pill">Escritório recém-inaugurado</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-arch">
+        <div class="big-mono">TP</div>
+        <div class="arch-name">Tamires Perin</div>
+        <div class="arch-sub">Advocacia</div>
+        <div class="arch-date">
+          <strong>26 de novembro de 2026</strong>
+          Inauguração do escritório próprio
+        </div>
+      </div>
+      <div class="hero-minis">
+        <div class="mini-card">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m0 0l-5 6a3.5 3.5 0 006 0L8 6m4 0l5 6a3.5 3.5 0 01-6 0l5-6M5 21h14M12 6v12"/></svg></span>
+          <span><strong>Previdenciário</strong><span>Benefícios do INSS</span></span>
+        </div>
+        <div class="mini-card">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V21h14V9.5M10 21v-6h4v6"/></svg></span>
+          <span><strong>Família</strong><span>Pensão, divórcio e guarda</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="momento">
+  <div class="wrap momento-grid">
+    <div>
+      <span class="eyebrow">O momento</span>
+      <h2>Um escritório novo, inaugurado para <em>atender melhor</em> você.</h2>
+      <p>A inauguração do escritório próprio, em 26 de novembro de 2026, marca uma nova fase da Tamires Perin Advocacia: um espaço pensado para receber cada cliente pessoalmente, com privacidade e tempo para ouvir a sua história.</p>
+      <p>Aqui, quem atende é a própria advogada. Da primeira conversa ao acompanhamento do caso, você fala com a Dra. Tamires e sabe exatamente com quem está o seu processo.</p>
+      <a class="btn" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Vim%20pelo%20site%20e%20quero%20conhecer%20o%20escrit%C3%B3rio." target="_blank" rel="noopener">Conhecer o escritório</a>
+    </div>
+    <div class="momento-cards">
+      <div class="mcard">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13M4 21h16M9 21v-6h6v6"/></svg></span>
+        <div>
+          <h3>Espaço próprio</h3>
+          <p>Escritório inaugurado em São José dos Quatro Marcos, feito para atender com conforto e privacidade.</p>
+        </div>
+      </div>
+      <div class="mcard">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4"/></svg></span>
+        <div>
+          <h3>Atendimento direto</h3>
+          <p>Você é atendido pela própria advogada, sem intermediários, do início ao fim do caso.</p>
+        </div>
+      </div>
+      <div class="mcard">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 3 5 6.5 5c2 0 3.5 1.1 5.5 3.2C14 6.1 15.5 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.4-9.5 9-9.5 9z" transform="scale(0.92) translate(1,1)"/></svg></span>
+        <div>
+          <h3>Acolhimento de verdade</h3>
+          <p>Casos de INSS e de família mexem com a vida das pessoas. Aqui, cada história é ouvida com respeito.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Você não está sozinho</span>
+      <h2>Quando o benefício trava, a vida não pode <em>esperar</em>.</h2>
+      <p>Muitos clientes chegam ao escritório depois de meses de espera, negativas do INSS ou conflitos familiares sem solução. Entender o seu momento é o primeiro passo para resolver.</p>
+    </div>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg></span>
+        <h3>Benefício negado ou parado</h3>
+        <p>Você contribuiu, fez o pedido e recebeu uma negativa, ou o processo simplesmente não anda. Uma análise cuidadosa mostra se cabe recurso ou ação para buscar o seu direito.</p>
+      </div>
+      <div class="dor-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 1112 12.4V14"/><circle cx="12" cy="17.2" r=".4" fill="currentColor"/></svg></span>
+        <h3>Dúvidas sobre aposentadoria</h3>
+        <p>Tempo de contribuição, regras de transição, BPC/LOAS, benefício por incapacidade: sem orientação, é fácil perder prazos e direitos. A primeira conversa organiza tudo.</p>
+      </div>
+      <div class="dor-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V21h14V9.5M10 21v-6h4v6"/></svg></span>
+        <h3>Família e pensão alimentícia</h3>
+        <p>Divórcio, guarda e pensão alimentícia pedem soluções que protejam quem você ama. Com orientação jurídica, o conflito vira um caminho claro e seguro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="frentes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Frentes de atendimento</span>
+      <h2>Como a Dra. Tamires pode <em>ajudar</em> você</h2>
+      <p>Atuação concentrada em previdenciário e família, com atendimento direto pelo WhatsApp oficial do escritório.</p>
+    </div>
+    <div class="frente-row">
+      <span class="frente-num">01</span>
+      <div>
+        <h3>Previdenciário <span class="tag">Frente principal</span></h3>
+        <p>Benefícios do INSS, aposentadorias, benefício por incapacidade e BPC/LOAS. Análise do seu caso com orientação clara sobre os próximos passos, no pedido administrativo ou na Justiça, quando necessário.</p>
+      </div>
+      <a class="frente-link" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Quero%20uma%20an%C3%A1lise%20do%20meu%20caso%20previdenci%C3%A1rio." target="_blank" rel="noopener">Falar sobre o caso
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="frente-row">
+      <span class="frente-num">02</span>
+      <div>
+        <h3>Família</h3>
+        <p>Divórcio, pensão alimentícia e guarda, tratados com discrição e respeito pela sua história e pelas pessoas envolvidas.</p>
+      </div>
+      <a class="frente-link" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Preciso%20de%20orienta%C3%A7%C3%A3o%20em%20uma%20quest%C3%A3o%20de%20fam%C3%ADlia." target="_blank" rel="noopener">Falar sobre o caso
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="frente-row">
+      <span class="frente-num">03</span>
+      <div>
+        <h3>Primeira conversa pelo WhatsApp</h3>
+        <p>Você conta o seu caso com calma e recebe a orientação inicial sobre os caminhos possíveis, sem sair de casa.</p>
+      </div>
+      <a class="frente-link" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Quero%20uma%20primeira%20conversa%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Começar agora
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="frente-row">
+      <span class="frente-num">04</span>
+      <div>
+        <h3>Acompanhamento do caso</h3>
+        <p>Atualizações e explicações em linguagem simples, para você saber sempre em que etapa está o seu caso e o que vem a seguir.</p>
+      </div>
+      <a class="frente-link" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Quero%20acompanhar%20o%20meu%20caso." target="_blank" rel="noopener">Falar com o escritório
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="frente-row">
+      <span class="frente-num">05</span>
+      <div>
+        <h3>Agendamento pelo WhatsApp</h3>
+        <p>Marque o seu atendimento pelo número oficial do escritório, com praticidade e sem burocracia.</p>
+      </div>
+      <a class="frente-link" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Quero%20agendar%20um%20atendimento." target="_blank" rel="noopener">Agendar
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo">
+      <div class="arch-frame">
+        <img src="foto-tamires.svg" alt="Dra. Tamires Perin no escritório recém-inaugurado">
+      </div>
+      <div class="cred-card cred-1">
+        <strong>OAB/MT 25.293</strong>
+        <span>Advogada</span>
+      </div>
+      <div class="cred-card cred-2">
+        <strong>São José dos Quatro Marcos</strong>
+        <span>Mato Grosso</span>
+      </div>
+      <div class="sobre-panel">
+        <span>Escritório próprio</span>
+        <strong>Inaugurado em 2026</strong>
+      </div>
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow">Sobre a advogada</span>
+      <h2>Quem atende você: <em>Tamires Perin</em></h2>
+      <p><strong>Advogada solo</strong>, à frente da Tamires Perin Advocacia em São José dos Quatro Marcos/MT. Em novembro de 2026, inaugurou o escritório próprio, um espaço pensado para receber cada cliente pessoalmente.</p>
+      <p>A atuação é concentrada em <strong>direito previdenciário</strong>, sua frente principal, e em <strong>direito de família</strong>. Nos reels do seu Instagram, ela compartilha conteúdo educativo sobre benefícios do INSS e pensão alimentícia, traduzindo o direito para a vida real de quem mais precisa.</p>
+      <p>Aqui, o atendimento é direto: você conversa com a advogada responsável pelo seu caso em todas as etapas.</p>
+      <a class="btn" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar com a Dra. Tamires</a>
+    </div>
+  </div>
+</section>
+
+<section class="vantagens">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Diferenciais</span>
+      <h2>Por que escolher a Tamires Perin <em>Advocacia</em></h2>
+    </div>
+    <div class="vant-grid">
+      <div class="vant-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4"/></svg></span>
+        <h3>Atendimento solo e direto</h3>
+        <p>Quem cuida do seu caso é a própria Dra. Tamires, em todas as etapas.</p>
+      </div>
+      <div class="vant-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13M4 21h16M9 21v-6h6v6"/></svg></span>
+        <h3>Escritório recém-inaugurado</h3>
+        <p>Espaço próprio aberto em novembro de 2026, feito para receber você com conforto.</p>
+      </div>
+      <div class="vant-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></svg></span>
+        <h3>Foco em duas frentes</h3>
+        <p>Previdenciário e família: atuação concentrada para cuidar melhor do seu caso.</p>
+      </div>
+      <div class="vant-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.8l4.5 2.2-4.5 2.2z" fill="currentColor" stroke="none"/></svg></span>
+        <h3>Conteúdo que educa</h3>
+        <p>Reels frequentes sobre INSS e pensão alimentícia, em linguagem que todo mundo entende.</p>
+      </div>
+    </div>
+    <div class="sec-head" style="margin-bottom:34px">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro contato ao <em>acompanhamento</em></h2>
+    </div>
+    <div class="passos">
+      <div class="passo">
+        <span class="n">1</span>
+        <h3>Chama no WhatsApp</h3>
+        <p>Você envia a primeira mensagem pelo número oficial do escritório.</p>
+      </div>
+      <div class="passo">
+        <span class="n">2</span>
+        <h3>Primeira conversa</h3>
+        <p>A Dra. Tamires ouve o seu caso e explica os caminhos possíveis.</p>
+      </div>
+      <div class="passo">
+        <span class="n">3</span>
+        <h3>Análise do caso</h3>
+        <p>Documentos e detalhes são avaliados para definir a melhor estratégia.</p>
+      </div>
+      <div class="passo">
+        <span class="n">4</span>
+        <h3>Acompanhamento</h3>
+        <p>Você acompanha cada etapa com explicações claras e atualizações.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Tire suas <em>dúvidas</em></h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Meu benefício do INSS foi negado. Ainda posso recorrer?</summary>
+        <div class="faq-body">Na maioria dos casos, sim. A negativa pode ser questionada por recurso administrativo no próprio INSS ou, quando necessário, na Justiça. O caminho ideal depende do motivo da negativa, por isso a análise do seu caso é o primeiro passo.</div>
+      </details>
+      <details>
+        <summary>Quais documentos ajudam na primeira análise do caso previdenciário?</summary>
+        <div class="faq-body">Documento de identidade, CPF, carteira de trabalho, extrato do CNIS e a carta de indeferimento do INSS, se você já tiver feito um pedido. Em casos de benefício por incapacidade, laudos e atestados médicos também são muito importantes. Na primeira conversa, você recebe a orientação sobre o que reunir no seu caso.</div>
+      </details>
+      <details>
+        <summary>Como funciona a pensão alimentícia?</summary>
+        <div class="faq-body">A pensão é definida considerando a necessidade de quem recebe e a possibilidade de quem paga. Ela pode ser combinada em acordo entre as partes ou definida pelo juiz. Também é possível pedir revisão quando a situação financeira de alguém muda. Cada caso tem detalhes próprios, e a orientação jurídica ajuda a proteger os direitos dos filhos.</div>
+      </details>
+      <details>
+        <summary>Quanto custam os honorários advocatícios?</summary>
+        <div class="faq-body">Os honorários seguem a tabela da OAB/MT e são combinados com transparência antes de qualquer compromisso, de acordo com o tipo de caso. Na primeira conversa, você entende as condições com clareza.</div>
+      </details>
+      <details>
+        <summary>Como faço para agendar um atendimento?</summary>
+        <div class="faq-body">É simples: chame o escritório no WhatsApp pelo botão desta página. Você conta o seu caso, recebe a orientação inicial e combina o atendimento, presencialmente no escritório em São José dos Quatro Marcos ou pelo próprio WhatsApp, conforme a sua necessidade.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Fale com o <em>escritório</em></h2>
+      <p>Envie a sua mensagem pelo formulário ou chame direto no WhatsApp. Quem responde é a equipe do escritório, com atendimento direto da Dra. Tamires.</p>
+      <div class="info-card">
+        <h3>WhatsApp oficial</h3>
+        <p><a href="https://wa.me/5565999980885" target="_blank" rel="noopener">(65) 99998-0885</a></p>
+      </div>
+      <div class="info-card">
+        <h3>Onde fica</h3>
+        <p>São José dos Quatro Marcos · MT</p>
+      </div>
+      <div class="info-card">
+        <h3>Instagram</h3>
+        <p><a href="https://www.instagram.com/tamiresperin.adv" target="_blank" rel="noopener">@tamiresperin.adv</a></p>
+      </div>
+    </div>
+    <form id="form-contato">
+      <h3>Envie a sua mensagem</h3>
+      <p class="fsub">Preencha e envie: a mensagem chega pronta no WhatsApp do escritório.</p>
+      <label for="f-nome">Seu nome</label>
+      <input id="f-nome" name="nome" type="text" placeholder="Como podemos te chamar?" required>
+      <label for="f-tel">Seu telefone (WhatsApp)</label>
+      <input id="f-tel" name="telefone" type="tel" placeholder="(65) 90000-0000">
+      <label for="f-assunto">Assunto</label>
+      <select id="f-assunto" name="assunto">
+        <option>Benefício do INSS negado ou parado</option>
+        <option>Aposentadoria</option>
+        <option>Benefício por incapacidade</option>
+        <option>BPC/LOAS</option>
+        <option>Pensão alimentícia</option>
+        <option>Divórcio e família</option>
+        <option>Outro assunto</option>
+      </select>
+      <label for="f-msg">Sua mensagem</label>
+      <textarea id="f-msg" name="mensagem" placeholder="Conte, com suas palavras, o que você precisa."></textarea>
+      <button class="btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <div class="fname">Tamires Perin Advocacia</div>
+        <p>Direito previdenciário e de família<br>OAB/MT 25.293 · São José dos Quatro Marcos/MT</p>
+      </div>
+      <div>
+        <p>WhatsApp: <a href="https://wa.me/5565999980885" target="_blank" rel="noopener">(65) 99998-0885</a><br>
+        Instagram: <a href="https://www.instagram.com/tamiresperin.adv" target="_blank" rel="noopener">@tamiresperin.adv</a></p>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Tamires Perin Advocacia. Todos os direitos reservados.</span>
+      <span>Conteúdo informativo, conforme o Código de Ética da OAB.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5565999980885?text=Ol%C3%A1%2C%20Dra.%20Tamires!%20Vim%20pelo%20site%20e%20quero%20uma%20primeira%20conversa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+  document.getElementById('form-contato').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nome = document.getElementById('f-nome').value.trim();
+    var tel = document.getElementById('f-tel').value.trim();
+    var assunto = document.getElementById('f-assunto').value;
+    var msg = document.getElementById('f-msg').value.trim();
+    var texto = 'Olá, Dra. Tamires! Vim pelo site e quero uma primeira conversa.';
+    if (nome) texto += '\nMeu nome é ' + nome + '.';
+    if (tel) texto += '\nMeu telefone é ' + tel + '.';
+    texto += '\nAssunto: ' + assunto + '.';
+    if (msg) texto += '\n' + msg;
+    window.open('https://wa.me/5565999980885?text=' + encodeURIComponent(texto), '_blank');
+  });
+</script>
+</body>
+</html>
